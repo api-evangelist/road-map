@@ -1,7 +1,7 @@
 ---
-title: Announcing the Roadie MCP Server(s)
-link: https://roadie.io/blog/announcing-the-roadie-mcp/
-published: '2025-07-31'
+title: Supercharge your GitLab setup with Roadie's Internal Developer Portal
+link: https://roadie.io/blog/supercharge-your-gitlab-setup/
+published: '2026-02-19'
 provider: roadie-io
 repo: https://github.com/api-evangelist/roadie-io
 domain: roadie.io
